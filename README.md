@@ -59,7 +59,7 @@ The downloader validates cached files and records source URL, HTTP status, size,
 ## Project map
 
 - `REPORT.md`: results and decision interpretation.
-- `CURRENT_PLAN.md`: approved timing and business design.
+- `docs/project-notes/CURRENT_PLAN.md`: approved timing and business design.
 - `SOURCES.md`: official provenance and source facts.
 - `outputs/feasibility.md`: current `PASS_WITH_LIMITATIONS` evidence gate.
 - `data/raw/download_manifest.csv`: verified source file inventory and hashes.
@@ -71,10 +71,10 @@ The downloader validates cached files and records source URL, HTTP status, size,
 - `presentation_assets/`: self-contained HTML dashboard, four 240-DPI presentation PNGs, a reproducible builder, and a concise result summary.
 - `dist/Restaurant_Market_Expansion_Submission_Presentation_2026-11-26.zip`: latest verified archive, including the presentation assets.
 - `dist/Restaurant_Market_Expansion_Submission.zip` and `dist/Restaurant_Market_Expansion_Submission_Audited_2026-11-26.zip`: earlier preserved packages.
-- `IMPLEMENTATION_STATUS.md` and `PROJECT_JOURNEY.md`: execution evidence and chronological record.
+- `docs/project-notes/IMPLEMENTATION_STATUS.md` and `docs/project-notes/PROJECT_JOURNEY.md`: execution evidence and chronological record.
 - `FINAL_AUDIT.md`: pre-submission quality audit, command results, limitations, and Git-review outcome.
-- `README_ORIGINAL.md`: preserved original proposal; the approved design is in `CURRENT_PLAN.md`.
-- `README_MLB_PROJECT_SETUP.md`: the original README from the remote repository's initial setup commit, retained because that commit is labeled for an MLB project.
+- `docs/project-notes/README_ORIGINAL.md`: preserved original proposal; the approved design is in `docs/project-notes/CURRENT_PLAN.md`.
+- `docs/project-notes/README_MLB_PROJECT_SETUP.md`: the original README from the remote repository's initial setup commit, retained because that commit is labeled for an MLB project.
 
 ## Presentation assets
 
