@@ -1,8 +1,12 @@
 # Restaurant Market Expansion: Reproducible Analysis
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![Data](https://img.shields.io/badge/data-US%20Census%20CBP%20%2B%20PEP-555)
+
 This repository contains the approved retrospective analysis of US limited-service restaurant market opportunity. The final comparison ranks the 100 largest eligible US metropolitan areas at the 2018-02-01 cutoff using population, a white-space score, and Ridge regression. The held-out target is industry-wide establishment net additions from CBP 2018 to CBP 2021.
 
 **Current result:** white-space performed best in the single 2018-2021 evaluation: its top five recorded 838 net additions, compared with -8 for both population and Ridge. See [REPORT.md](REPORT.md) for rankings, metrics, interpretation, and limitations. This outcome is not a chain-level profit or causal estimate.
+
+![Method comparison](presentation_assets/method_comparison.png)
 
 ## Design
 
