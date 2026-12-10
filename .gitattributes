@@ -1,0 +1,2 @@
+# Generated presentation HTML should not count toward the repo language
+presentation_assets/** linguist-generated=true
