@@ -36,4 +36,4 @@ Counts are the CBP establishment measure anchored to the week containing March 1
 
 ## Gate decision
 
-**PASS_WITH_LIMITATIONS.** The approved model pipeline has completed and can be reproduced from the cached source files. Empirical findings and metric definitions are in `REPORT.md` and the generated CSVs under `outputs/tables/`. Dataset QA is in `outputs/dataset_qa.json`. Earlier blocked-run records remain in `PROJECT_JOURNEY.md`; they describe prior execution restrictions and are superseded by the verified local run recorded there.
+**PASS_WITH_LIMITATIONS.** The approved model pipeline has completed and can be reproduced from the cached source files. Empirical findings and metric definitions are in `REPORT.md` and the generated CSVs under `outputs/tables/`. Dataset QA is in `outputs/dataset_qa.json`. Earlier blocked-run records remain in `docs/project-notes/PROJECT_JOURNEY.md`; they describe prior execution restrictions and are superseded by the verified local run recorded there.
