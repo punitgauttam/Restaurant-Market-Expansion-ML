@@ -1,6 +1,6 @@
 # Approved historical design — 3-year prospect selection backtest
 
-**Status: APPROVED BY USER in this conversation on 2026-11-26.** This supersedes the proposed dates in the original README for the implementation run. The original README is preserved as `README_ORIGINAL.md`; `AGENT.md` remains the execution contract.
+**Status: APPROVED BY USER in this conversation on 2026-11-26.** This supersedes the proposed dates in the original README for the implementation run. The original README is preserved as `project-notes/README_ORIGINAL.md`; `project-notes/AGENT.md` remains the execution contract.
 
 ## Why the original design cannot be used prospectively
 
