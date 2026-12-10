@@ -4,7 +4,7 @@
 
 ## Method, provenance, and results
 
-- Approved methodology: [`../docs/revised_design_proposal.md`](../docs/revised_design_proposal.md) and [`../CURRENT_PLAN.md`](../CURRENT_PLAN.md)
+- Approved methodology: [`../docs/revised_design_proposal.md`](../docs/revised_design_proposal.md) and [`../docs/project-notes/CURRENT_PLAN.md`](../docs/project-notes/CURRENT_PLAN.md)
 - Feasibility gate and source-by-source evidence: [`../outputs/feasibility.md`](../outputs/feasibility.md)
 - Official sources and provenance: [`../SOURCES.md`](../SOURCES.md) and [`../data/raw/download_manifest.csv`](../data/raw/download_manifest.csv)
 - Final audit: [`../FINAL_AUDIT.md`](../FINAL_AUDIT.md)
