@@ -48,7 +48,7 @@
 
 ## Status / next action
 
-The code scaffold, temporal gates and evaluation functions have passed unit tests and a synthetic CLI smoke test. The actual project data and model results remain unverified. The main external blocker is DNS/network access to official Census sources. The substantive user decision still required is whether to approve the alternate 2010–2015 training / 2018–2023 evaluation chronology.
+The pipeline code, temporal gates and evaluation functions have passed unit tests and a synthetic CLI smoke test. The actual project data and model results remain unverified. The main external blocker is DNS/network access to official Census sources. The substantive user decision still required is whether to approve the alternate 2010–2015 training / 2018–2023 evaluation chronology.
 
 
 ## 2026-11-26 — Reassessment of revised historical windows and geography
