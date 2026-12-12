@@ -29,7 +29,7 @@ A complicated model is **not** a grading objective. The professor grades the coh
 
 ## 3. Mandatory feasibility gate — before modelling
 
-The agent must create a documented `outputs/feasibility.md` and establish:
+The project must create a documented `outputs/feasibility.md` and establish:
 
 - Official source URLs and successful downloads/API access for the required CBP and ACS vintages, plus a county-to-CBSA mapping.
 - Actual industry classification codes and comparability across **2009, 2014 and 2019** (including the 2007-to-2012 NAICS revision). Do not assume a code is identical across vintages.
@@ -137,7 +137,7 @@ python run_all.py
 # If implemented: python run_all.py --skip-download
 ```
 
-The agent must make the final commands match the actual implementation, test them in a clean environment where possible, and ensure `run_all.py` reproduces the tables/figures used in the presentation. Never commit keys, credentials or unnecessary large files.
+The final commands must match the actual implementation and be tested in a clean environment where possible, and `run_all.py` must reproduce the tables/figures used in the presentation. Never commit keys, credentials or unnecessary large files.
 
 ## 9. Required deliverables and presentation
 
@@ -154,15 +154,15 @@ This document specifies a plan only. **No model results, downloads, API compatib
 
 ## 14. Autonomous execution and data/security requirements
 
-**The coding agent owns the end-to-end execution.** The user should not be expected to manually locate, download, clean, merge, or upload datasets. The agent must independently research official public sources, fetch the required files or API extracts, validate them, build the dataset, implement the methods, run the evaluation, and prepare reproducible outputs. Do not ask the user to perform routine project work.
+**The project is executed end to end in code.** Datasets are not located, downloaded, cleaned, merged or uploaded by hand. The pipeline must independently research official public sources, fetch the required files or API extracts, validate them, build the dataset, implement the methods, run the evaluation, and prepare reproducible outputs. Routine project work is automated.
 
 If a source requires a free API key or account credential, first determine whether the same public data can be obtained without one. Prefer unauthenticated official downloads where practical. If a key is genuinely required, explain the exact blocker and offer a secure local configuration path; never ask the user to paste a secret into chat, a source file, a notebook, a log, or a Git commit.
 
 ### Local-first data handling
 
-- Run the agent, models, data processing and analysis locally. Do not send project datasets, source extracts, prompts containing local data, credentials, or generated results to third-party cloud model APIs or external services.
+- Run models, data processing and analysis locally. Do not send project datasets, source extracts, prompts containing local data, credentials, or generated results to third-party cloud model APIs or external services.
 - Internet access may be used **only to retrieve public source material and verify documentation/licensing**. Keep network activity limited to the official sources and endpoints needed for this project.
-- A local Ollama model does not by itself guarantee system security. Treat the agent as software with potentially broad filesystem and shell access; restrict it to the project workspace where possible and require explicit confirmation before destructive or out-of-scope operations.
+- A local Ollama model does not by itself guarantee system security. Treat any automation tooling as software with potentially broad filesystem and shell access; restrict it to the project workspace where possible and require explicit confirmation before destructive or out-of-scope operations.
 - Use public, non-sensitive data only. Do not collect personal data or attempt to identify individuals.
 
 ### Data integrity and security
@@ -177,9 +177,9 @@ If a source requires a free API key or account credential, first determine wheth
 
 ### Leakage and evaluation security
 
-The agent is responsible for preventing **temporal leakage, target leakage and evaluation contamination**. For every feature, it must verify when the information was publicly available, not merely the year the data describes. It must also ensure that test-period outcomes never influence candidate selection, feature engineering, preprocessing, model selection, hyperparameter tuning, threshold choices or narrative conclusions. Any leakage risk must be documented and resolved before results are reported.
+The pipeline is responsible for preventing **temporal leakage, target leakage and evaluation contamination**. For every feature, it must verify when the information was publicly available, not merely the year the data describes. It must also ensure that test-period outcomes never influence candidate selection, feature engineering, preprocessing, model selection, hyperparameter tuning, threshold choices or narrative conclusions. Any leakage risk must be documented and resolved before results are reported.
 
-The agent must run automated assertions that:
+The pipeline must run automated assertions that:
 1. every feature's availability date is on or before its simulated decision cutoff;
 2. every target period begins after that cutoff;
 3. training and evaluation observations are separated as specified;
