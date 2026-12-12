@@ -39,3 +39,16 @@ outputs/figures/*
 
 # Submission archives are distributed separately
 dist/
+
+# Development-assistant instruction files (kept locally, not published)
+docs/project-notes/AGENT.md
+AGENT.md
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+CODEX*.md
+opencode.json
+.claude/
+.codex/
+.cursor/
+.github/copilot-instructions.md

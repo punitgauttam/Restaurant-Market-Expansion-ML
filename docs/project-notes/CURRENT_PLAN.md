@@ -1,6 +1,6 @@
 # Current approved plan — Restaurant Market Expansion
 
-**Current authority for implementation:** `docs/revised_design_proposal.md` (approved in chat on 2026-11-26). The original README is preserved as `README_ORIGINAL.md`; `AGENT.md` remains the execution contract. The revised timing plan supersedes the original proposed 2009–2014 / 2014–2019 backtest dates.
+**Current authority for implementation:** `docs/revised_design_proposal.md` (approved in chat on 2026-11-26). The original README is preserved as `README_ORIGINAL.md`; the original coding-agent execution contract (`AGENT.md`) is no longer tracked in this repository. The revised timing plan supersedes the original proposed 2009–2014 / 2014–2019 backtest dates.
 
 ## Business decision
 Rank the top 100 eligible US Metropolitan Statistical Areas (MSAs) by pre-outcome population, then compare three methods for prioritising five markets for limited-service restaurant expansion:

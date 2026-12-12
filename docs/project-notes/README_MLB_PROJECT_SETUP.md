@@ -99,7 +99,6 @@ The following is a **planned structure**, not a claim that these files already e
 ```text
 .
 ├── README.md                  project specification and run instructions
-├── AGENT.md                   staged instructions and safeguards for coding agent
 ├── SOURCES.md                 exact public datasets, URLs, release dates, access dates
 ├── REPORT.md                  internal results and limitations (optional for submission)
 ├── PROJECT_JOURNEY.md         decisions, pivots, experiments, failures (internal)
@@ -151,7 +150,7 @@ The agent must make the final commands match the actual implementation, test the
 
 ## 10. Honest current status and next action
 
-This document specifies a plan only. **No model results, downloads, API compatibility checks, or historical-release-date checks have been completed.** Next: follow `AGENT.md` **Phase 0 (environment) and Phase 1 (feasibility)**, review the findings with the user, then implement the smallest defensible end-to-end pipeline.
+This document specifies a plan only. **No model results, downloads, API compatibility checks, or historical-release-date checks have been completed.** Next: **Phase 0 (environment) and Phase 1 (feasibility)**, review the findings with the user, then implement the smallest defensible end-to-end pipeline.
 
 ## 14. Autonomous execution and data/security requirements
 
