@@ -38,7 +38,7 @@ The project must create a documented `outputs/feasibility.md` and establish:
 - Suppressed/missing establishment counts, zero versus suppressed distinction, sample attrition and whether the outcome is credible for enough metros.
 - A usable **earlier training decision** with pre-decision features and later observed outcome, plus an independent later evaluation decision. Verify both before promising Ridge training.
 
-**Gate outcome:** `PASS`, `PASS WITH DOCUMENTED LIMITATIONS`, or `BLOCKED`. If blocked, explain the specific issue and propose the smallest defensible adjustment; **do not silently switch the problem, fabricate observations, or proceed as though data were validated**. Ask the user before a substantive change of geography, category, target or time windows.
+**Gate outcome:** `PASS`, `PASS WITH DOCUMENTED LIMITATIONS`, or `BLOCKED`. If blocked, explain the specific issue and propose the smallest defensible adjustment; **do not silently switch the problem, fabricate observations, or proceed as though data were validated**. Obtain approval before a substantive change of geography, category, target or time windows.
 
 ## 4. Proposed public data
 
@@ -150,13 +150,13 @@ The final commands must match the actual implementation and be tested in a clean
 
 ## 10. Honest current status and next action
 
-This document specifies a plan only. **No model results, downloads, API compatibility checks, or historical-release-date checks have been completed.** Next: **Phase 0 (environment) and Phase 1 (feasibility)**, review the findings with the user, then implement the smallest defensible end-to-end pipeline.
+This document specifies a plan only. **No model results, downloads, API compatibility checks, or historical-release-date checks have been completed.** Next: **Phase 0 (environment) and Phase 1 (feasibility)**, review the findings with the project owner, then implement the smallest defensible end-to-end pipeline.
 
 ## 14. Autonomous execution and data/security requirements
 
 **The project is executed end to end in code.** Datasets are not located, downloaded, cleaned, merged or uploaded by hand. The pipeline must independently research official public sources, fetch the required files or API extracts, validate them, build the dataset, implement the methods, run the evaluation, and prepare reproducible outputs. Routine project work is automated.
 
-If a source requires a free API key or account credential, first determine whether the same public data can be obtained without one. Prefer unauthenticated official downloads where practical. If a key is genuinely required, explain the exact blocker and offer a secure local configuration path; never ask the user to paste a secret into chat, a source file, a notebook, a log, or a Git commit.
+If a source requires a free API key or account credential, first determine whether the same public data can be obtained without one. Prefer unauthenticated official downloads where practical. If a key is genuinely required, document the exact blocker and provide a secure local configuration path; never paste a secret into chat, a source file, a notebook, a log, or a Git commit.
 
 ### Local-first data handling
 

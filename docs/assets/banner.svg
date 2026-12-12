@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-labelledby="title desc">
+  <title id="title">Restaurant market expansion analysis</title>
+  <desc id="desc">Three evidence-based ranking methods identify candidate metropolitan areas for restaurant expansion.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="1" stop-color="#172b3b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39d6bb"/>
+      <stop offset="1" stop-color="#8be1ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="360" rx="28" fill="url(#bg)"/>
+  <path d="M0 292 C250 252 360 330 600 286 S980 214 1440 280" fill="none" stroke="#264257" stroke-width="2"/>
+  <path d="M0 315 C260 278 370 348 630 308 S1020 232 1440 298" fill="none" stroke="#20394d" stroke-width="2"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="92" y="110" fill="#8be1ff" font-size="19" font-weight="700" letter-spacing="3">MARKET SELECTION · US METRO AREAS</text>
+    <text x="88" y="184" fill="#f3f7fb" font-size="48" font-weight="700">Restaurant Expansion</text>
+    <text x="92" y="226" fill="#b9c9d7" font-size="23">A reproducible comparison of three market ranking methods</text>
+    <text x="92" y="300" fill="#39d6bb" font-size="16" font-weight="600">CENSUS DATA</text>
+    <circle cx="224" cy="294" r="4" fill="#637e91"/>
+    <text x="244" y="300" fill="#39d6bb" font-size="16" font-weight="600">LEAKAGE CHECKS</text>
+    <circle cx="407" cy="294" r="4" fill="#637e91"/>
+    <text x="428" y="300" fill="#39d6bb" font-size="16" font-weight="600">HELD-OUT EVALUATION</text>
+  </g>
+  <g transform="translate(900 65)">
+    <rect width="425" height="225" rx="18" fill="#142436" stroke="#35536a"/>
+    <text x="28" y="38" fill="#b9c9d7" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.5">TOP FIVE · OBSERVED NET ADDITIONS</text>
+    <text x="28" y="82" fill="#f3f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="17">White-space</text>
+    <rect x="28" y="97" width="322" height="15" rx="7" fill="#39d6bb"/>
+    <text x="363" y="110" fill="#39d6bb" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">838</text>
+    <text x="28" y="148" fill="#f3f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="17">Population</text>
+    <rect x="28" y="163" width="9" height="15" rx="7" fill="#8292a6"/>
+    <text x="53" y="176" fill="#b9c9d7" font-family="Segoe UI, Arial, sans-serif" font-size="16">−8</text>
+    <text x="160" y="148" fill="#f3f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="17">Ridge</text>
+    <rect x="160" y="163" width="9" height="15" rx="7" fill="#8292a6"/>
+    <text x="185" y="176" fill="#b9c9d7" font-family="Segoe UI, Arial, sans-serif" font-size="16">−8</text>
+    <text x="28" y="207" fill="#72889a" font-family="Segoe UI, Arial, sans-serif" font-size="12">Single 2018–2021 evaluation window · CBP industry totals</text>
+  </g>
+</svg>

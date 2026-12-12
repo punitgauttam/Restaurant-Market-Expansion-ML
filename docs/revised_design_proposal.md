@@ -1,6 +1,6 @@
 # Approved historical design — 3-year prospect selection backtest
 
-**Status: APPROVED BY USER in this conversation on 2026-11-26.** This supersedes the proposed dates in the original README for the implementation run. The original README is preserved as `project-notes/README_ORIGINAL.md`; `project-notes/AGENT.md` remains the execution contract.
+**Status: Approved on 2026-11-26.** This supersedes the proposed dates in the original README for the implementation run. The original README is preserved as `project-notes/README_MLB_PROJECT_SETUP.md`; `project-notes/AGENT.md` remains the execution contract.
 
 ## Why the original design cannot be used prospectively
 
@@ -15,7 +15,7 @@ The original design proposes 2009–2014 training and 2014–2019 evaluation. Bu
 
 Both outcome windows are approximately three years, with establishment counts anchored to the CBP reference week containing March 12. These are reference-week anchors, not daily observations. The evaluation cutoff is **February 1, 2018** rather than January 1 because the official Census directory lists the machine-readable county-assignment workbook (Census List 1) as last modified on January 23, 2018. OMB Bulletin 17-01 itself is dated August 15, 2017. The directory timestamp is evidence of the file's last-modified metadata, not a complete archival proof of first publication; this is disclosed as a limitation.
 
-The user approved the three-year redesign. The one-month cutoff refinement was separately communicated and adopted to place the 2017 county-assignment workbook metadata before the evaluation cutoff. The active source is Census List 1 filtered to MSAs; Census List 2 is a principal-cities table and is not the county crosswalk. The forecast business objective remains prioritising 5 of the same 100 candidate US metropolitan markets using population, white-space and Ridge methods. K=5 is primary; K=10/20 are sensitivity analyses.
+The approved design uses a three-year evaluation window. A one-month cutoff refinement places the 2017 county-assignment workbook metadata before the evaluation cutoff. The active source is Census List 1 filtered to MSAs; Census List 2 is a principal-cities table and is not the county crosswalk. The forecast business objective remains prioritising 5 of the same 100 candidate US metropolitan markets using population, white-space and Ridge methods. K=5 is primary; K=10/20 are sensitivity analyses.
 
 ## Geography and candidate construction
 

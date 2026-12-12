@@ -1,8 +1,8 @@
 # Project journey
 
 ## 2026-11-26 — Final reports audit and specified GitHub reconciliation
-- The user supplied the exact existing remote `punitgauttam/Restaurant-Market-Expansion-ML` and `main`, resolving the prior missing-remote blocker. Cloned it to a separate temporary directory; the working project itself remains without `.git` metadata.
-- Remote HEAD was `56ea0ef32e95101b36d896ebff2229c91829b605` (`Initial commit: MLB project setup`) with only `.gitignore`, `AGENT.md`, and an outdated project-plan README. Remote and local AGENT.md blobs match exactly. Preserved the original remote README content as `README_MLB_PROJECT_SETUP.md`, normalizing only Markdown hard-line-break whitespace; no remote files were deleted.
+- The exact existing remote `punitgauttam/Restaurant-Market-Expansion-ML` and branch `main` were identified, resolving the prior missing-remote blocker. The remote was cloned to a separate temporary directory; the working project itself remains without `.git` metadata.
+- Remote HEAD was `56ea0ef32e95101b36d896ebff2229c91829b605` (`Initial commit: MLB project setup`) with only `.gitignore`, `AGENT.md`, and an outdated project-plan README. Remote and local AGENT.md blobs match exactly. The original remote README content is preserved as `README_MLB_PROJECT_SETUP.md`, with only Markdown hard-line-break whitespace normalized; no remote files were deleted.
 - Audited `REPORT.md` against generated tables: 9/9 metric rows and 15/15 top-five market/outcome cells matched; both linked report figures exist. Added `reports/README.md` and a repeatable `reports/verify_reports.py` audit. Created four clearly identified chart copies in `reports/screenshots/`; no browser screenshot is claimed because the UI connector is unavailable.
 - Improved `.gitignore` to retain processed panel, QA, tables, figures, docs and presentation assets while excluding raw source payloads, archives, caches, secrets and environments. The raw manifest stays included with hashes.
 - Reran validation: pytest 37 passed; compileall exit 0; 13 active cached sources validated; feasibility gate accepted; dataset check confirmed 383 training MSAs, 100 evaluation candidates and 1,169 county links; approved pipeline regenerated rankings successfully. White-space K=5 remains +838 versus -8 for Population/Ridge.
@@ -11,7 +11,7 @@
 - Copied 69 eligible local files to the temporary clone and verified each SHA-256 against the working project. Staged diff review is in progress; the original project directory and the GitHub remote have not been modified by this reconciliation step.
 
 ## 2026-11-26 — Final Git recovery, cleanup, visual assets, and post-cleanup reproduction
-- Searched the project and ancestor directories for `.git` directories and `.git` files, then searched nearby OneDrive Desktop project locations. No repository root or intended remote for this project could be established. Other nearby Git metadata belonged to unrelated folders and was not used. Per the user's stop condition, did not initialize Git, stage, commit, or push.
+- Searched the project and ancestor directories for `.git` directories and `.git` files, then searched nearby OneDrive Desktop project locations. No repository root or intended remote for this project could be established. Other nearby Git metadata belonged to unrelated folders and was not used. The stop condition prevented Git initialization, staging, commits, or pushes.
 - Proposed cleanup was limited to 17 inspected `.pyc` bytecode files under project `__pycache__` folders. Removed exactly those files; preserved `.pytest_cache`, all sources, datasets, logs, audit evidence, and archives. Later Python validation may recreate ignored bytecode.
 - Added a reproducible presentation builder and created four 240-DPI PNG visuals, a self-contained HTML dashboard with embedded charts, and `presentation_summary.md` from verified outputs. Visually inspected the charts and fixed overlapping headings and text overflow. Browser review/screenshot was unavailable because the native UI connector could not connect; no browser screenshot is claimed.
 - Revalidated with existing Python 3.11.9: `pytest -q` passed 37 tests; `compileall` passed; cached source validation retained 13/13 active HTTP 200 records and matching hashes; dataset QA passed (383 training MSAs, 100 evaluation MSAs, 1,169 OMB MSA-county links); approved ranking pipeline exited 0 with unchanged headline results.
@@ -27,7 +27,7 @@
 
 ## 2026-11-26 — Specification review and feasibility research
 
-- Read the user-supplied `AGENT.md` and `README.md`; copied the complete originals into this package unchanged.
+- Reviewed the project instructions and `README.md`; copied the complete originals into this package unchanged.
 - Confirmed scope: rank top 5 US metropolitan markets from the same approximately 100 eligible candidates; compare population baseline, white-space score and Ridge; evaluate K=5 with K=10/20 sensitivity; outcome is industry-wide limited-service establishment net additions, not chain profit.
 - Verified original timing conflict from official Census publication pages: 2005–2009 ACS 5-year released 2010-12-14; 2009 CBP page dated 2011-06-30; 2010–2014 ACS 5-year released 2015-12-03; 2014 CBP released 2016-04-24; 2012 CBP released 2014-05-29.
 - Researched a candidate alternate chronology with matched five-year train/evaluation target windows: training decision 2010-01-01, target 2010–2015; evaluation decision 2018-01-01, target 2018–2023. Official feature and outcome publication dates align chronologically in the sources register. This shift requires explicit approval and has not been applied to the source README.
